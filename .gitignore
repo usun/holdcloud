@@ -1,0 +1,7 @@
+.obsidian/
+*.db
+*.cache
+.DS_Store
+Thumbs.db
+.env
+.env.*

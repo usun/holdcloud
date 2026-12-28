@@ -1,0 +1,21 @@
+name: Sync to Gitee
+
+on:
+  push:
+    # branches: [main, master]
+    # 修改为no-such-branch,禁用同步任务
+    branches: [no-such-branch]
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sync GitHub to Gitee
+        uses: Yikun/hub-mirror-action@master
+        with:
+          src: github/${{ github.repository_owner }}
+          dst: gitee/${{ secrets.GITEE_USER }}
+          dst_key: ${{ secrets.GITEE_PRIVATE_KEY }}
+          dst_token: ${{ secrets.GITEE_TOKEN }}
+          static_list: HoldCloud
+          force_update: true
