@@ -6,7 +6,7 @@
 
 [HoldCloud](https://holdsite.top/) is our pick for a next-generation VPN in 2027. It offers fast, reliable servers across multiple regions at an affordable price. If you’re looking for a VPN you can count on, holdsite.top is worth a look.
 
-Explore YouTube, Telegram, Facebook, X, and more from around the world.
+Explore YouTube, Telegram, Facebook, X, Claude, ChatGPT, and more from around the world.
 
 For AI enthusiasts, HoldCloud offers an affordable way to use Claude for reasoning, GPT for general knowledge, Gemini for long documents, and Midjourney for image creation.
 
@@ -33,6 +33,8 @@ The service supports ChatGPT and TikTok, as well as streaming platforms such as 
 - Get prompt support through tickets or live chat on Telegram.
 
 ## HoldCloud Plans and Pricing
+
+> The plans and prices shown here are for reference only. Check the official website for current plans and pricing.
 
 ![HoldCloud subscription plans and prices](assets/Pasted%20image%2020261228222621.png)
 
