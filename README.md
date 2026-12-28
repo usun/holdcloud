@@ -31,6 +31,8 @@ HoldCloud 厚德云，稳定好用的优质SS/SSR机场，也是入口数量极�
 
 ## HoldCloud套餐
 
+> 仅供参考，以官方最新套餐和定价为主
+
 ![](assets/Pasted%20image%2020261228222621.png)
   
 ![](assets/Pasted%20image%2020261228222736.png)
